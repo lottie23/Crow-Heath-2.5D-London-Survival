@@ -4,6 +4,7 @@
  */
 
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { BladeShopModal } from './components/BladeShopModal';
 import { CustodyModal } from './components/CustodyModal';
 import {
@@ -1163,6 +1164,9 @@ export default function App() {
           onBailOut={handlePryBailOut}
         />
       )}
+
+      {/* Vercel Speed Insights */}
+      <SpeedInsights />
     </main>
   );
 }
