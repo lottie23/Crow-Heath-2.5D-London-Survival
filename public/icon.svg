@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#12151c"/>
+  <rect x="36" y="36" width="440" height="440" rx="68" fill="#1a1f28" stroke="#f59e0b" stroke-width="10"/>
+  <!-- Road stripes -->
+  <rect x="64" y="246" width="384" height="20" fill="#2c3340"/>
+  <rect x="84" y="252" width="52" height="8" rx="4" fill="#f59e0b"/>
+  <rect x="176" y="252" width="52" height="8" rx="4" fill="#f59e0b"/>
+  <rect x="268" y="252" width="52" height="8" rx="4" fill="#f59e0b"/>
+  <rect x="360" y="252" width="52" height="8" rx="4" fill="#f59e0b"/>
+  <!-- Viaduct Brick Arch silhouette -->
+  <path d="M92 210 L92 140 C92 104 128 84 180 84 L332 84 C384 84 420 104 420 140 L420 210 L368 210 L368 164 C368 134 320 120 256 120 C192 120 144 134 144 164 L144 210 Z" fill="#9a3428"/>
+  <!-- Crow Heath Street Sign Plate -->
+  <rect x="86" y="286" width="340" height="126" rx="14" fill="#f4f4f0" stroke="#111318" stroke-width="8"/>
+  <rect x="96" y="296" width="320" height="106" rx="8" fill="none" stroke="#b91c1c" stroke-width="6"/>
+  <text x="256" y="356" text-anchor="middle" font-family="Impact, Arial Narrow, sans-serif" font-weight="900" font-size="64" letter-spacing="4" fill="#111318">CROW</text>
+  <text x="256" y="394" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="28" letter-spacing="8" fill="#b91c1c">HEATH</text>
+  <!-- Police red/blue flash accents -->
+  <rect x="190" y="216" width="60" height="14" rx="7" fill="#ef4444"/>
+  <rect x="262" y="216" width="60" height="14" rx="7" fill="#3b82f6"/>
+</svg>

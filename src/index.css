@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0c0e12;
+    color: #f1f3f5;
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    touch-action: none;
+    overscroll-behavior: none;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: 'DIN Condensed', 'Arial Narrow', 'Roboto Condensed', 'Helvetica Neue', Impact, system-ui, sans-serif;
+}
+
+.font-mono-hud {
+  font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-text-stroke {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 3px rgba(9, 11, 15, 0.92);
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
+}
+
+.safe-top {
+  padding-top: max(12px, env(safe-area-inset-top));
+}
+
+.safe-bottom {
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+}
+
+.safe-left {
+  padding-left: max(12px, env(safe-area-inset-left));
+}
+
+.safe-right {
+  padding-right: max(12px, env(safe-area-inset-right));
+}
+
+/* === GRITTY SOUTH LONDON ESTATE GUI SYSTEM === */
+.estate-panel {
+  background-color: #111315;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.018) 0px,
+      rgba(255, 255, 255, 0.018) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    radial-gradient(circle at 14% 10%, rgba(27, 94, 58, 0.14), transparent 55%),
+    radial-gradient(circle at 88% 92%, rgba(217, 119, 6, 0.1), transparent 52%);
+  border-color: rgba(120, 130, 142, 0.38);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    inset 0 0 24px rgba(0, 0, 0, 0.55),
+    0 14px 38px rgba(0, 0, 0, 0.78);
+}
+
+.estate-card {
+  background-color: #15181b;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.012) 0px,
+    rgba(255, 255, 255, 0.012) 2px,
+    transparent 2px,
+    transparent 6px
+  );
+  border-color: rgba(108, 118, 128, 0.34);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.estate-sign-header {
+  background-color: #101413;
+  background-image: linear-gradient(
+    90deg,
+    rgba(27, 94, 58, 0.32) 0%,
+    rgba(17, 19, 21, 0.96) 55%,
+    rgba(217, 119, 6, 0.16) 100%
+  );
+  border-bottom: 1px solid rgba(27, 94, 58, 0.65);
+}
+
+.estate-glass-popup {
+  background-color: rgba(15, 18, 22, 0.42);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: 1px solid rgba(217, 119, 6, 0.48);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.92);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.42);
+}
+
+.estate-glass-popup-green {
+  background-color: rgba(15, 18, 22, 0.42);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: 1px solid rgba(27, 94, 58, 0.78);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.92);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.42);
+}
+
+.estate-glass-popup-red {
+  background-color: rgba(24, 12, 14, 0.46);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: 1px solid rgba(239, 68, 68, 0.65);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.92);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+}
+

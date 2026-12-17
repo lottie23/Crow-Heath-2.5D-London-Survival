@@ -1,0 +1,6 @@
+{
+  "name": "SE20 Heat",
+  "description": "A 2.5D overhead mobile action driving game set in a gritty South East London neighborhood inspired by Penge and Brixton.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
